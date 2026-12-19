@@ -4,6 +4,15 @@
 
 科学文献整理、蛋白质与 RNA 亲和力预测、科研工具调用的配套代码。以已发表的 RNAffinityDB 为数据基础。新增贡献包括近期文献核验、指令构建、操作轨迹重建与两个独立的 Qwen3-8B 微调实验。
 
+## 模型与评审材料
+
+| 任务 | Hugging Face 适配器 | 本地评测目录 |
+|---|---|---|
+| 亲和力预测 | [BioInteract-Qwen3-8B-Affinity](https://huggingface.co/waitoumiu/BioInteract-Qwen3-8B-Affinity) | `models/affinity` |
+| 科研工具调用 | [BioInteract-Qwen3-8B-Agent](https://huggingface.co/waitoumiu/BioInteract-Qwen3-8B-Agent) | `models/agent` |
+
+分别搭配原始基座使用。下载权限由模型仓库单独管理。直接复核下方汇总结果无需下载模型。
+
 ## 两分钟离线演示
 
 在代码根目录，用 Python 3.10 或更高版本运行。无需密钥、网络、真实数据或 GPU。
