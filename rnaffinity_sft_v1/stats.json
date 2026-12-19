@@ -1,0 +1,19 @@
+{
+  "source": "RNAffinityDB_v1.0_20261004.xlsx",
+  "sha256": "cfc5ba2204e5c0259f0c69ba9b4139873f105623a7e05f3e74e7aca3548d7330",
+  "source_rows": 10016,
+  "counts": {
+    "outside_subset": 7237,
+    "non_point_or_text": 460,
+    "included_rows": 2319
+  },
+  "unique_pairs": 2137,
+  "split": {
+    "train": 1709,
+    "validation": 214,
+    "test": 214
+  },
+  "repeated_pairs": 125,
+  "span_over_one": 28,
+  "max_combined_chars": 5335
+}

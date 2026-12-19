@@ -1,0 +1,2621 @@
+{
+  "test_sha256": "8287b76478ce562149809172c749571b5deff50fd9899d436ee44107ae296411",
+  "train_mean": 6.520807489760093,
+  "adapter_sha256": "0b14877f9dcb18ae78fc6dfbe5996aca6cc53588cf6f943017847ab48df07ba2",
+  "affinity": {
+    "zero": [
+      {
+        "line": 1,
+        "target": 7.52,
+        "raw": "-0.23"
+      },
+      {
+        "line": 2,
+        "target": 4.33,
+        "raw": "-1.23"
+      },
+      {
+        "line": 3,
+        "target": 6.52,
+        "raw": "-1.23"
+      },
+      {
+        "line": 4,
+        "target": 7.54,
+        "raw": "-1.23"
+      },
+      {
+        "line": 5,
+        "target": 6.51,
+        "raw": "-1.23"
+      },
+      {
+        "line": 6,
+        "target": 7.8,
+        "raw": "-1.23"
+      },
+      {
+        "line": 7,
+        "target": 4.89,
+        "raw": "-0.45"
+      },
+      {
+        "line": 8,
+        "target": 4.49,
+        "raw": "-1.23"
+      },
+      {
+        "line": 9,
+        "target": 5.07,
+        "raw": "-0.45"
+      },
+      {
+        "line": 10,
+        "target": 6.33,
+        "raw": "-0.35"
+      },
+      {
+        "line": 11,
+        "target": 5.52,
+        "raw": "-1.23"
+      },
+      {
+        "line": 12,
+        "target": 7.64,
+        "raw": "-1.23"
+      },
+      {
+        "line": 13,
+        "target": 4.98,
+        "raw": "-0.45"
+      },
+      {
+        "line": 14,
+        "target": 4.3,
+        "raw": "-1.50"
+      },
+      {
+        "line": 15,
+        "target": 8.15,
+        "raw": "-0.45"
+      },
+      {
+        "line": 16,
+        "target": 6.96,
+        "raw": "-0.45"
+      },
+      {
+        "line": 17,
+        "target": 6.4,
+        "raw": "-1.23"
+      },
+      {
+        "line": 18,
+        "target": 5.47,
+        "raw": "-0.12"
+      },
+      {
+        "line": 19,
+        "target": 7.72,
+        "raw": "-0.45"
+      },
+      {
+        "line": 20,
+        "target": 7.44,
+        "raw": "-1.23"
+      },
+      {
+        "line": 21,
+        "target": 6.52,
+        "raw": "-0.32"
+      },
+      {
+        "line": 22,
+        "target": 6.45,
+        "raw": "-1.23"
+      },
+      {
+        "line": 23,
+        "target": 6.22,
+        "raw": "-1.23"
+      },
+      {
+        "line": 24,
+        "target": 6.63,
+        "raw": "-0.45"
+      },
+      {
+        "line": 25,
+        "target": 6.21,
+        "raw": "-0.45"
+      },
+      {
+        "line": 26,
+        "target": 7.43,
+        "raw": "-0.45"
+      },
+      {
+        "line": 27,
+        "target": 7.39,
+        "raw": "-1.23"
+      },
+      {
+        "line": 28,
+        "target": 4.89,
+        "raw": "-0.33"
+      },
+      {
+        "line": 29,
+        "target": 5.82,
+        "raw": "-0.85"
+      },
+      {
+        "line": 30,
+        "target": 7.69,
+        "raw": "-1.23"
+      },
+      {
+        "line": 31,
+        "target": 7.37,
+        "raw": "-1.23"
+      },
+      {
+        "line": 32,
+        "target": 6.84,
+        "raw": "-0.23"
+      },
+      {
+        "line": 33,
+        "target": 6.44,
+        "raw": "-0.23"
+      },
+      {
+        "line": 34,
+        "target": 6.42,
+        "raw": "-1.23"
+      },
+      {
+        "line": 35,
+        "target": 5.99,
+        "raw": "-1.23"
+      },
+      {
+        "line": 36,
+        "target": 6.24,
+        "raw": "-1.23"
+      },
+      {
+        "line": 37,
+        "target": 6.15,
+        "raw": "-0.23"
+      },
+      {
+        "line": 38,
+        "target": 5.52,
+        "raw": "-1.23"
+      },
+      {
+        "line": 39,
+        "target": 6.52,
+        "raw": "-0.23"
+      },
+      {
+        "line": 40,
+        "target": 7.63,
+        "raw": "-1.23"
+      },
+      {
+        "line": 41,
+        "target": 5.35,
+        "raw": "-0.78"
+      },
+      {
+        "line": 42,
+        "target": 6.0,
+        "raw": "-1.23"
+      },
+      {
+        "line": 43,
+        "target": 8.8,
+        "raw": "-0.23"
+      },
+      {
+        "line": 44,
+        "target": 6.82,
+        "raw": "-0.45"
+      },
+      {
+        "line": 45,
+        "target": 6.66,
+        "raw": "-0.75"
+      },
+      {
+        "line": 46,
+        "target": 5.63,
+        "raw": "-1.23"
+      },
+      {
+        "line": 47,
+        "target": 7.51,
+        "raw": "-0.45"
+      },
+      {
+        "line": 48,
+        "target": 6.19,
+        "raw": "-1.23"
+      },
+      {
+        "line": 49,
+        "target": 6.12,
+        "raw": "-1.23"
+      },
+      {
+        "line": 50,
+        "target": 7.98,
+        "raw": "-1.23"
+      },
+      {
+        "line": 51,
+        "target": 4.39,
+        "raw": "-1.23"
+      },
+      {
+        "line": 52,
+        "target": 6.68,
+        "raw": "-0.45"
+      },
+      {
+        "line": 53,
+        "target": 7.2,
+        "raw": "-1.23"
+      },
+      {
+        "line": 54,
+        "target": 7.44,
+        "raw": "-0.12"
+      },
+      {
+        "line": 55,
+        "target": 8.51,
+        "raw": "-1.23"
+      },
+      {
+        "line": 56,
+        "target": 6.74,
+        "raw": "-0.23"
+      },
+      {
+        "line": 57,
+        "target": 8.15,
+        "raw": "-1.23"
+      },
+      {
+        "line": 58,
+        "target": 7.55,
+        "raw": "-0.78"
+      },
+      {
+        "line": 59,
+        "target": 4.12,
+        "raw": "-1.23"
+      },
+      {
+        "line": 60,
+        "target": 8.75,
+        "raw": "-1.23"
+      },
+      {
+        "line": 61,
+        "target": 6.41,
+        "raw": "-0.25"
+      },
+      {
+        "line": 62,
+        "target": 6.3,
+        "raw": "-1.23"
+      },
+      {
+        "line": 63,
+        "target": 6.52,
+        "raw": "-1.23"
+      },
+      {
+        "line": 64,
+        "target": 7.36,
+        "raw": "-1.23"
+      },
+      {
+        "line": 65,
+        "target": 4.84,
+        "raw": "-0.45"
+      },
+      {
+        "line": 66,
+        "target": 5.87,
+        "raw": "-0.83"
+      },
+      {
+        "line": 67,
+        "target": 6.64,
+        "raw": "-0.55"
+      },
+      {
+        "line": 68,
+        "target": 7.49,
+        "raw": "-1.23"
+      },
+      {
+        "line": 69,
+        "target": 5.4,
+        "raw": "-1.23"
+      },
+      {
+        "line": 70,
+        "target": 5.3,
+        "raw": "-0.23"
+      },
+      {
+        "line": 71,
+        "target": 4.81,
+        "raw": "-0.25"
+      },
+      {
+        "line": 72,
+        "target": 5.51,
+        "raw": "-1.23"
+      },
+      {
+        "line": 73,
+        "target": 8.89,
+        "raw": "-1.23"
+      },
+      {
+        "line": 74,
+        "target": 7.61,
+        "raw": "-1.23"
+      },
+      {
+        "line": 75,
+        "target": 6.69,
+        "raw": "-0.56"
+      },
+      {
+        "line": 76,
+        "target": 4.57,
+        "raw": "-0.75"
+      },
+      {
+        "line": 77,
+        "target": 6.36,
+        "raw": "-1.23"
+      },
+      {
+        "line": 78,
+        "target": 6.84,
+        "raw": "-0.34"
+      },
+      {
+        "line": 79,
+        "target": 7.57,
+        "raw": "-1.23"
+      },
+      {
+        "line": 80,
+        "target": 6.94,
+        "raw": "-0.25"
+      },
+      {
+        "line": 81,
+        "target": 6.67,
+        "raw": "-0.85"
+      },
+      {
+        "line": 82,
+        "target": 5.97,
+        "raw": "-1.23"
+      },
+      {
+        "line": 83,
+        "target": 7.03,
+        "raw": "-1.23"
+      },
+      {
+        "line": 84,
+        "target": 5.39,
+        "raw": "-0.35"
+      },
+      {
+        "line": 85,
+        "target": 6.22,
+        "raw": "-1.23"
+      },
+      {
+        "line": 86,
+        "target": 7.44,
+        "raw": "-0.45"
+      },
+      {
+        "line": 87,
+        "target": 5.55,
+        "raw": "-1.23"
+      },
+      {
+        "line": 88,
+        "target": 8.03,
+        "raw": "-1.23"
+      },
+      {
+        "line": 89,
+        "target": 7.6,
+        "raw": "-0.23"
+      },
+      {
+        "line": 90,
+        "target": 5.85,
+        "raw": "-1.23"
+      },
+      {
+        "line": 91,
+        "target": 4.88,
+        "raw": "-0.45"
+      },
+      {
+        "line": 92,
+        "target": 6.39,
+        "raw": "-1.23"
+      },
+      {
+        "line": 93,
+        "target": 6.88,
+        "raw": "-1.23"
+      },
+      {
+        "line": 94,
+        "target": 7.01,
+        "raw": "-1.23"
+      },
+      {
+        "line": 95,
+        "target": 6.12,
+        "raw": "-1.23"
+      },
+      {
+        "line": 96,
+        "target": 6.3,
+        "raw": "-0.23"
+      },
+      {
+        "line": 97,
+        "target": 6.11,
+        "raw": "-0.55"
+      },
+      {
+        "line": 98,
+        "target": 6.76,
+        "raw": "-0.33"
+      },
+      {
+        "line": 99,
+        "target": 8.7,
+        "raw": "-1.23"
+      },
+      {
+        "line": 100,
+        "target": 6.42,
+        "raw": "-0.33"
+      },
+      {
+        "line": 101,
+        "target": 7.81,
+        "raw": "-1.23"
+      },
+      {
+        "line": 102,
+        "target": 5.92,
+        "raw": "-0.45"
+      },
+      {
+        "line": 103,
+        "target": 6.87,
+        "raw": "-0.82"
+      },
+      {
+        "line": 104,
+        "target": 5.92,
+        "raw": "-1.23"
+      },
+      {
+        "line": 105,
+        "target": 5.52,
+        "raw": "-0.85"
+      },
+      {
+        "line": 106,
+        "target": 6.87,
+        "raw": "-1.23"
+      },
+      {
+        "line": 107,
+        "target": 2.69,
+        "raw": "-1.23"
+      },
+      {
+        "line": 108,
+        "target": 7.45,
+        "raw": "-1.23"
+      },
+      {
+        "line": 109,
+        "target": 8.4,
+        "raw": "-1.23"
+      },
+      {
+        "line": 110,
+        "target": 7.35,
+        "raw": "-1.23"
+      },
+      {
+        "line": 111,
+        "target": 7.82,
+        "raw": "-1.23"
+      },
+      {
+        "line": 112,
+        "target": 7.52,
+        "raw": "-1.23"
+      },
+      {
+        "line": 113,
+        "target": 8.02,
+        "raw": "-1.23"
+      },
+      {
+        "line": 114,
+        "target": 5.47,
+        "raw": "-0.45"
+      },
+      {
+        "line": 115,
+        "target": 7.48,
+        "raw": "-1.23"
+      },
+      {
+        "line": 116,
+        "target": 7.1,
+        "raw": "-1.23"
+      },
+      {
+        "line": 117,
+        "target": 8.0,
+        "raw": "-1.23"
+      },
+      {
+        "line": 118,
+        "target": 8.59,
+        "raw": "-1.23"
+      },
+      {
+        "line": 119,
+        "target": 7.13,
+        "raw": "-1.23"
+      },
+      {
+        "line": 120,
+        "target": 10.49,
+        "raw": "-1.23"
+      },
+      {
+        "line": 121,
+        "target": 7.69,
+        "raw": "-1.23"
+      },
+      {
+        "line": 122,
+        "target": 5.45,
+        "raw": "-0.85"
+      },
+      {
+        "line": 123,
+        "target": 4.83,
+        "raw": "-0.15"
+      },
+      {
+        "line": 124,
+        "target": 8.43,
+        "raw": "-1.50"
+      },
+      {
+        "line": 125,
+        "target": 7.38,
+        "raw": "-0.45"
+      },
+      {
+        "line": 126,
+        "target": 5.7,
+        "raw": "-1.23"
+      },
+      {
+        "line": 127,
+        "target": 5.92,
+        "raw": "-0.25"
+      },
+      {
+        "line": 128,
+        "target": 6.73,
+        "raw": "-1.23"
+      },
+      {
+        "line": 129,
+        "target": 5.96,
+        "raw": "-0.25"
+      },
+      {
+        "line": 130,
+        "target": 5.9,
+        "raw": "-1.23"
+      },
+      {
+        "line": 131,
+        "target": 5.72,
+        "raw": "-0.25"
+      },
+      {
+        "line": 132,
+        "target": 4.22,
+        "raw": "-0.12"
+      },
+      {
+        "line": 133,
+        "target": 7.59,
+        "raw": "-1.23"
+      },
+      {
+        "line": 134,
+        "target": 8.51,
+        "raw": "-1.23"
+      },
+      {
+        "line": 135,
+        "target": 6.3,
+        "raw": "-0.45"
+      },
+      {
+        "line": 136,
+        "target": 6.59,
+        "raw": "-0.45"
+      },
+      {
+        "line": 137,
+        "target": 6.8,
+        "raw": "-1.23"
+      },
+      {
+        "line": 138,
+        "target": 7.7,
+        "raw": "-0.12"
+      },
+      {
+        "line": 139,
+        "target": 5.66,
+        "raw": "-1.23"
+      },
+      {
+        "line": 140,
+        "target": 4.77,
+        "raw": "-1.23"
+      },
+      {
+        "line": 141,
+        "target": 6.05,
+        "raw": "-1.23"
+      },
+      {
+        "line": 142,
+        "target": 4.82,
+        "raw": "-0.33"
+      },
+      {
+        "line": 143,
+        "target": 7.14,
+        "raw": "-1.23"
+      },
+      {
+        "line": 144,
+        "target": 6.55,
+        "raw": "-1.23"
+      },
+      {
+        "line": 145,
+        "target": 6.42,
+        "raw": "-1.23"
+      },
+      {
+        "line": 146,
+        "target": 4.32,
+        "raw": "-1.23"
+      },
+      {
+        "line": 147,
+        "target": 7.7,
+        "raw": "-1.23"
+      },
+      {
+        "line": 148,
+        "target": 8.85,
+        "raw": "-1.23"
+      },
+      {
+        "line": 149,
+        "target": 7.3,
+        "raw": "-0.23"
+      },
+      {
+        "line": 150,
+        "target": 4.72,
+        "raw": "-1.23"
+      },
+      {
+        "line": 151,
+        "target": 7.08,
+        "raw": "-1.23"
+      },
+      {
+        "line": 152,
+        "target": 6.7,
+        "raw": "-0.12"
+      },
+      {
+        "line": 153,
+        "target": 4.99,
+        "raw": "-1.33"
+      },
+      {
+        "line": 154,
+        "target": 5.77,
+        "raw": "-0.78"
+      },
+      {
+        "line": 155,
+        "target": 6.79,
+        "raw": "-1.00"
+      },
+      {
+        "line": 156,
+        "target": 5.7,
+        "raw": "-1.23"
+      },
+      {
+        "line": 157,
+        "target": 4.35,
+        "raw": "-0.23"
+      },
+      {
+        "line": 158,
+        "target": 7.42,
+        "raw": "-1.23"
+      },
+      {
+        "line": 159,
+        "target": 6.37,
+        "raw": "-1.23"
+      },
+      {
+        "line": 160,
+        "target": 6.07,
+        "raw": "-1.23"
+      },
+      {
+        "line": 161,
+        "target": 8.96,
+        "raw": "-0.45"
+      },
+      {
+        "line": 162,
+        "target": 5.92,
+        "raw": "-1.23"
+      },
+      {
+        "line": 163,
+        "target": 5.68,
+        "raw": "-1.23"
+      },
+      {
+        "line": 164,
+        "target": 8.01,
+        "raw": "-0.23"
+      },
+      {
+        "line": 165,
+        "target": 7.4,
+        "raw": "-1.23"
+      },
+      {
+        "line": 166,
+        "target": 7.22,
+        "raw": "-1.23"
+      },
+      {
+        "line": 167,
+        "target": 6.48,
+        "raw": "-1.23"
+      },
+      {
+        "line": 168,
+        "target": 10.11,
+        "raw": "-1.23"
+      },
+      {
+        "line": 169,
+        "target": 7.03,
+        "raw": "-1.23"
+      },
+      {
+        "line": 170,
+        "target": 6.82,
+        "raw": "-0.45"
+      },
+      {
+        "line": 171,
+        "target": 7.35,
+        "raw": "-1.23"
+      },
+      {
+        "line": 172,
+        "target": 5.91,
+        "raw": "-1.23"
+      },
+      {
+        "line": 173,
+        "target": 5.3,
+        "raw": "-0.23"
+      },
+      {
+        "line": 174,
+        "target": 6.77,
+        "raw": "-0.45"
+      },
+      {
+        "line": 175,
+        "target": 5.14,
+        "raw": "-1.23"
+      },
+      {
+        "line": 176,
+        "target": 5.42,
+        "raw": "-0.45"
+      },
+      {
+        "line": 177,
+        "target": 8.82,
+        "raw": "-0.78"
+      },
+      {
+        "line": 178,
+        "target": 6.71,
+        "raw": "-1.23"
+      },
+      {
+        "line": 179,
+        "target": 7.71,
+        "raw": "-0.35"
+      },
+      {
+        "line": 180,
+        "target": 10.31,
+        "raw": "-0.32"
+      },
+      {
+        "line": 181,
+        "target": 5.6,
+        "raw": "-1.23"
+      },
+      {
+        "line": 182,
+        "target": 6.66,
+        "raw": "-0.23"
+      },
+      {
+        "line": 183,
+        "target": 6.38,
+        "raw": "-0.25"
+      },
+      {
+        "line": 184,
+        "target": 6.78,
+        "raw": "-1.23"
+      },
+      {
+        "line": 185,
+        "target": 6.82,
+        "raw": "-1.23"
+      },
+      {
+        "line": 186,
+        "target": 5.49,
+        "raw": "-1.23"
+      },
+      {
+        "line": 187,
+        "target": 6.57,
+        "raw": "-1.23"
+      },
+      {
+        "line": 188,
+        "target": 6.32,
+        "raw": "-1.23"
+      },
+      {
+        "line": 189,
+        "target": 6.51,
+        "raw": "-1.23"
+      },
+      {
+        "line": 190,
+        "target": 6.75,
+        "raw": "-1.23"
+      },
+      {
+        "line": 191,
+        "target": 8.99,
+        "raw": "-1.23"
+      },
+      {
+        "line": 192,
+        "target": 4.23,
+        "raw": "-0.45"
+      },
+      {
+        "line": 193,
+        "target": 5.99,
+        "raw": "-0.33"
+      },
+      {
+        "line": 194,
+        "target": 6.79,
+        "raw": "-0.45"
+      },
+      {
+        "line": 195,
+        "target": 7.7,
+        "raw": "-0.75"
+      },
+      {
+        "line": 196,
+        "target": 8.75,
+        "raw": "-0.45"
+      },
+      {
+        "line": 197,
+        "target": 5.25,
+        "raw": "-1.23"
+      },
+      {
+        "line": 198,
+        "target": 6.71,
+        "raw": "-1.23"
+      },
+      {
+        "line": 199,
+        "target": 5.37,
+        "raw": "-0.33"
+      },
+      {
+        "line": 200,
+        "target": 7.14,
+        "raw": "-0.78"
+      },
+      {
+        "line": 201,
+        "target": 5.77,
+        "raw": "-1.23"
+      },
+      {
+        "line": 202,
+        "target": 7.65,
+        "raw": "-1.23"
+      },
+      {
+        "line": 203,
+        "target": 5.15,
+        "raw": "-1.23"
+      },
+      {
+        "line": 204,
+        "target": 6.44,
+        "raw": "-0.23"
+      },
+      {
+        "line": 205,
+        "target": 5.48,
+        "raw": "-1.23"
+      },
+      {
+        "line": 206,
+        "target": 7.63,
+        "raw": "-0.45"
+      },
+      {
+        "line": 207,
+        "target": 7.64,
+        "raw": "-1.23"
+      },
+      {
+        "line": 208,
+        "target": 6.09,
+        "raw": "-1.23"
+      },
+      {
+        "line": 209,
+        "target": 8.32,
+        "raw": "-0.12"
+      },
+      {
+        "line": 210,
+        "target": 6.75,
+        "raw": "-0.23"
+      },
+      {
+        "line": 211,
+        "target": 7.65,
+        "raw": "-0.31"
+      },
+      {
+        "line": 212,
+        "target": 4.05,
+        "raw": "-1.23"
+      },
+      {
+        "line": 213,
+        "target": 8.59,
+        "raw": "-1.23"
+      },
+      {
+        "line": 214,
+        "target": 5.39,
+        "raw": "-0.45"
+      }
+    ],
+    "epoch-3": [
+      {
+        "line": 1,
+        "target": 7.52,
+        "raw": "6.26"
+      },
+      {
+        "line": 2,
+        "target": 4.33,
+        "raw": "6.70"
+      },
+      {
+        "line": 3,
+        "target": 6.52,
+        "raw": "5.78"
+      },
+      {
+        "line": 4,
+        "target": 7.54,
+        "raw": "6.72"
+      },
+      {
+        "line": 5,
+        "target": 6.51,
+        "raw": "6.15"
+      },
+      {
+        "line": 6,
+        "target": 7.8,
+        "raw": "7.77"
+      },
+      {
+        "line": 7,
+        "target": 4.89,
+        "raw": "5.37"
+      },
+      {
+        "line": 8,
+        "target": 4.49,
+        "raw": "3.63"
+      },
+      {
+        "line": 9,
+        "target": 5.07,
+        "raw": "4.81"
+      },
+      {
+        "line": 10,
+        "target": 6.33,
+        "raw": "5.56"
+      },
+      {
+        "line": 11,
+        "target": 5.52,
+        "raw": "6.45"
+      },
+      {
+        "line": 12,
+        "target": 7.64,
+        "raw": "6.26"
+      },
+      {
+        "line": 13,
+        "target": 4.98,
+        "raw": "6.02"
+      },
+      {
+        "line": 14,
+        "target": 4.3,
+        "raw": "5.94"
+      },
+      {
+        "line": 15,
+        "target": 8.15,
+        "raw": "7.05"
+      },
+      {
+        "line": 16,
+        "target": 6.96,
+        "raw": "7.20"
+      },
+      {
+        "line": 17,
+        "target": 6.4,
+        "raw": "7.57"
+      },
+      {
+        "line": 18,
+        "target": 5.47,
+        "raw": "4.64"
+      },
+      {
+        "line": 19,
+        "target": 7.72,
+        "raw": "7.47"
+      },
+      {
+        "line": 20,
+        "target": 7.44,
+        "raw": "6.77"
+      },
+      {
+        "line": 21,
+        "target": 6.52,
+        "raw": "6.80"
+      },
+      {
+        "line": 22,
+        "target": 6.45,
+        "raw": "7.59"
+      },
+      {
+        "line": 23,
+        "target": 6.22,
+        "raw": "6.51"
+      },
+      {
+        "line": 24,
+        "target": 6.63,
+        "raw": "6.84"
+      },
+      {
+        "line": 25,
+        "target": 6.21,
+        "raw": "5.52"
+      },
+      {
+        "line": 26,
+        "target": 7.43,
+        "raw": "7.73"
+      },
+      {
+        "line": 27,
+        "target": 7.39,
+        "raw": "6.54"
+      },
+      {
+        "line": 28,
+        "target": 4.89,
+        "raw": "5.60"
+      },
+      {
+        "line": 29,
+        "target": 5.82,
+        "raw": "5.47"
+      },
+      {
+        "line": 30,
+        "target": 7.69,
+        "raw": "7.58"
+      },
+      {
+        "line": 31,
+        "target": 7.37,
+        "raw": "7.87"
+      },
+      {
+        "line": 32,
+        "target": 6.84,
+        "raw": "7.27"
+      },
+      {
+        "line": 33,
+        "target": 6.44,
+        "raw": "6.78"
+      },
+      {
+        "line": 34,
+        "target": 6.42,
+        "raw": "5.95"
+      },
+      {
+        "line": 35,
+        "target": 5.99,
+        "raw": "6.08"
+      },
+      {
+        "line": 36,
+        "target": 6.24,
+        "raw": "6.54"
+      },
+      {
+        "line": 37,
+        "target": 6.15,
+        "raw": "6.79"
+      },
+      {
+        "line": 38,
+        "target": 5.52,
+        "raw": "6.69"
+      },
+      {
+        "line": 39,
+        "target": 6.52,
+        "raw": "5.85"
+      },
+      {
+        "line": 40,
+        "target": 7.63,
+        "raw": "7.71"
+      },
+      {
+        "line": 41,
+        "target": 5.35,
+        "raw": "5.30"
+      },
+      {
+        "line": 42,
+        "target": 6.0,
+        "raw": "5.02"
+      },
+      {
+        "line": 43,
+        "target": 8.8,
+        "raw": "6.56"
+      },
+      {
+        "line": 44,
+        "target": 6.82,
+        "raw": "6.88"
+      },
+      {
+        "line": 45,
+        "target": 6.66,
+        "raw": "6.95"
+      },
+      {
+        "line": 46,
+        "target": 5.63,
+        "raw": "7.28"
+      },
+      {
+        "line": 47,
+        "target": 7.51,
+        "raw": "6.69"
+      },
+      {
+        "line": 48,
+        "target": 6.19,
+        "raw": "7.30"
+      },
+      {
+        "line": 49,
+        "target": 6.12,
+        "raw": "7.52"
+      },
+      {
+        "line": 50,
+        "target": 7.98,
+        "raw": "8.49"
+      },
+      {
+        "line": 51,
+        "target": 4.39,
+        "raw": "4.82"
+      },
+      {
+        "line": 52,
+        "target": 6.68,
+        "raw": "7.52"
+      },
+      {
+        "line": 53,
+        "target": 7.2,
+        "raw": "7.79"
+      },
+      {
+        "line": 54,
+        "target": 7.44,
+        "raw": "7.17"
+      },
+      {
+        "line": 55,
+        "target": 8.51,
+        "raw": "6.89"
+      },
+      {
+        "line": 56,
+        "target": 6.74,
+        "raw": "6.69"
+      },
+      {
+        "line": 57,
+        "target": 8.15,
+        "raw": "7.20"
+      },
+      {
+        "line": 58,
+        "target": 7.55,
+        "raw": "7.71"
+      },
+      {
+        "line": 59,
+        "target": 4.12,
+        "raw": "5.42"
+      },
+      {
+        "line": 60,
+        "target": 8.75,
+        "raw": "9.40"
+      },
+      {
+        "line": 61,
+        "target": 6.41,
+        "raw": "6.84"
+      },
+      {
+        "line": 62,
+        "target": 6.3,
+        "raw": "7.48"
+      },
+      {
+        "line": 63,
+        "target": 6.52,
+        "raw": "7.87"
+      },
+      {
+        "line": 64,
+        "target": 7.36,
+        "raw": "6.77"
+      },
+      {
+        "line": 65,
+        "target": 4.84,
+        "raw": "5.82"
+      },
+      {
+        "line": 66,
+        "target": 5.87,
+        "raw": "7.50"
+      },
+      {
+        "line": 67,
+        "target": 6.64,
+        "raw": "6.67"
+      },
+      {
+        "line": 68,
+        "target": 7.49,
+        "raw": "7.70"
+      },
+      {
+        "line": 69,
+        "target": 5.4,
+        "raw": "6.02"
+      },
+      {
+        "line": 70,
+        "target": 5.3,
+        "raw": "5.05"
+      },
+      {
+        "line": 71,
+        "target": 4.81,
+        "raw": "5.77"
+      },
+      {
+        "line": 72,
+        "target": 5.51,
+        "raw": "6.25"
+      },
+      {
+        "line": 73,
+        "target": 8.89,
+        "raw": "8.09"
+      },
+      {
+        "line": 74,
+        "target": 7.61,
+        "raw": "6.92"
+      },
+      {
+        "line": 75,
+        "target": 6.69,
+        "raw": "5.98"
+      },
+      {
+        "line": 76,
+        "target": 4.57,
+        "raw": "5.76"
+      },
+      {
+        "line": 77,
+        "target": 6.36,
+        "raw": "6.65"
+      },
+      {
+        "line": 78,
+        "target": 6.84,
+        "raw": "7.43"
+      },
+      {
+        "line": 79,
+        "target": 7.57,
+        "raw": "7.42"
+      },
+      {
+        "line": 80,
+        "target": 6.94,
+        "raw": "5.86"
+      },
+      {
+        "line": 81,
+        "target": 6.67,
+        "raw": "7.00"
+      },
+      {
+        "line": 82,
+        "target": 5.97,
+        "raw": "5.75"
+      },
+      {
+        "line": 83,
+        "target": 7.03,
+        "raw": "6.82"
+      },
+      {
+        "line": 84,
+        "target": 5.39,
+        "raw": "4.56"
+      },
+      {
+        "line": 85,
+        "target": 6.22,
+        "raw": "6.58"
+      },
+      {
+        "line": 86,
+        "target": 7.44,
+        "raw": "6.96"
+      },
+      {
+        "line": 87,
+        "target": 5.55,
+        "raw": "4.90"
+      },
+      {
+        "line": 88,
+        "target": 8.03,
+        "raw": "7.51"
+      },
+      {
+        "line": 89,
+        "target": 7.6,
+        "raw": "8.37"
+      },
+      {
+        "line": 90,
+        "target": 5.85,
+        "raw": "5.07"
+      },
+      {
+        "line": 91,
+        "target": 4.88,
+        "raw": "5.37"
+      },
+      {
+        "line": 92,
+        "target": 6.39,
+        "raw": "7.43"
+      },
+      {
+        "line": 93,
+        "target": 6.88,
+        "raw": "7.44"
+      },
+      {
+        "line": 94,
+        "target": 7.01,
+        "raw": "6.77"
+      },
+      {
+        "line": 95,
+        "target": 6.12,
+        "raw": "7.50"
+      },
+      {
+        "line": 96,
+        "target": 6.3,
+        "raw": "6.57"
+      },
+      {
+        "line": 97,
+        "target": 6.11,
+        "raw": "6.80"
+      },
+      {
+        "line": 98,
+        "target": 6.76,
+        "raw": "7.65"
+      },
+      {
+        "line": 99,
+        "target": 8.7,
+        "raw": "6.87"
+      },
+      {
+        "line": 100,
+        "target": 6.42,
+        "raw": "5.89"
+      },
+      {
+        "line": 101,
+        "target": 7.81,
+        "raw": "8.63"
+      },
+      {
+        "line": 102,
+        "target": 5.92,
+        "raw": "5.47"
+      },
+      {
+        "line": 103,
+        "target": 6.87,
+        "raw": "7.25"
+      },
+      {
+        "line": 104,
+        "target": 5.92,
+        "raw": "6.50"
+      },
+      {
+        "line": 105,
+        "target": 5.52,
+        "raw": "6.84"
+      },
+      {
+        "line": 106,
+        "target": 6.87,
+        "raw": "6.95"
+      },
+      {
+        "line": 107,
+        "target": 2.69,
+        "raw": "5.03"
+      },
+      {
+        "line": 108,
+        "target": 7.45,
+        "raw": "6.92"
+      },
+      {
+        "line": 109,
+        "target": 8.4,
+        "raw": "7.32"
+      },
+      {
+        "line": 110,
+        "target": 7.35,
+        "raw": "8.30"
+      },
+      {
+        "line": 111,
+        "target": 7.82,
+        "raw": "6.80"
+      },
+      {
+        "line": 112,
+        "target": 7.52,
+        "raw": "7.80"
+      },
+      {
+        "line": 113,
+        "target": 8.02,
+        "raw": "6.59"
+      },
+      {
+        "line": 114,
+        "target": 5.47,
+        "raw": "6.07"
+      },
+      {
+        "line": 115,
+        "target": 7.48,
+        "raw": "7.39"
+      },
+      {
+        "line": 116,
+        "target": 7.1,
+        "raw": "8.02"
+      },
+      {
+        "line": 117,
+        "target": 8.0,
+        "raw": "6.95"
+      },
+      {
+        "line": 118,
+        "target": 8.59,
+        "raw": "7.33"
+      },
+      {
+        "line": 119,
+        "target": 7.13,
+        "raw": "7.80"
+      },
+      {
+        "line": 120,
+        "target": 10.49,
+        "raw": "8.92"
+      },
+      {
+        "line": 121,
+        "target": 7.69,
+        "raw": "7.60"
+      },
+      {
+        "line": 122,
+        "target": 5.45,
+        "raw": "7.48"
+      },
+      {
+        "line": 123,
+        "target": 4.83,
+        "raw": "4.49"
+      },
+      {
+        "line": 124,
+        "target": 8.43,
+        "raw": "7.34"
+      },
+      {
+        "line": 125,
+        "target": 7.38,
+        "raw": "7.29"
+      },
+      {
+        "line": 126,
+        "target": 5.7,
+        "raw": "5.50"
+      },
+      {
+        "line": 127,
+        "target": 5.92,
+        "raw": "5.57"
+      },
+      {
+        "line": 128,
+        "target": 6.73,
+        "raw": "7.16"
+      },
+      {
+        "line": 129,
+        "target": 5.96,
+        "raw": "6.52"
+      },
+      {
+        "line": 130,
+        "target": 5.9,
+        "raw": "6.89"
+      },
+      {
+        "line": 131,
+        "target": 5.72,
+        "raw": "5.87"
+      },
+      {
+        "line": 132,
+        "target": 4.22,
+        "raw": "6.25"
+      },
+      {
+        "line": 133,
+        "target": 7.59,
+        "raw": "7.51"
+      },
+      {
+        "line": 134,
+        "target": 8.51,
+        "raw": "7.20"
+      },
+      {
+        "line": 135,
+        "target": 6.3,
+        "raw": "5.82"
+      },
+      {
+        "line": 136,
+        "target": 6.59,
+        "raw": "5.99"
+      },
+      {
+        "line": 137,
+        "target": 6.8,
+        "raw": "7.94"
+      },
+      {
+        "line": 138,
+        "target": 7.7,
+        "raw": "7.22"
+      },
+      {
+        "line": 139,
+        "target": 5.66,
+        "raw": "7.86"
+      },
+      {
+        "line": 140,
+        "target": 4.77,
+        "raw": "4.34"
+      },
+      {
+        "line": 141,
+        "target": 6.05,
+        "raw": "6.04"
+      },
+      {
+        "line": 142,
+        "target": 4.82,
+        "raw": "5.30"
+      },
+      {
+        "line": 143,
+        "target": 7.14,
+        "raw": "8.42"
+      },
+      {
+        "line": 144,
+        "target": 6.55,
+        "raw": "6.40"
+      },
+      {
+        "line": 145,
+        "target": 6.42,
+        "raw": "6.86"
+      },
+      {
+        "line": 146,
+        "target": 4.32,
+        "raw": "4.50"
+      },
+      {
+        "line": 147,
+        "target": 7.7,
+        "raw": "6.61"
+      },
+      {
+        "line": 148,
+        "target": 8.85,
+        "raw": "8.80"
+      },
+      {
+        "line": 149,
+        "target": 7.3,
+        "raw": "7.54"
+      },
+      {
+        "line": 150,
+        "target": 4.72,
+        "raw": "6.30"
+      },
+      {
+        "line": 151,
+        "target": 7.08,
+        "raw": "7.75"
+      },
+      {
+        "line": 152,
+        "target": 6.7,
+        "raw": "6.80"
+      },
+      {
+        "line": 153,
+        "target": 4.99,
+        "raw": "4.47"
+      },
+      {
+        "line": 154,
+        "target": 5.77,
+        "raw": "4.80"
+      },
+      {
+        "line": 155,
+        "target": 6.79,
+        "raw": "8.37"
+      },
+      {
+        "line": 156,
+        "target": 5.7,
+        "raw": "5.20"
+      },
+      {
+        "line": 157,
+        "target": 4.35,
+        "raw": "4.10"
+      },
+      {
+        "line": 158,
+        "target": 7.42,
+        "raw": "6.30"
+      },
+      {
+        "line": 159,
+        "target": 6.37,
+        "raw": "6.55"
+      },
+      {
+        "line": 160,
+        "target": 6.07,
+        "raw": "5.27"
+      },
+      {
+        "line": 161,
+        "target": 8.96,
+        "raw": "8.86"
+      },
+      {
+        "line": 162,
+        "target": 5.92,
+        "raw": "4.72"
+      },
+      {
+        "line": 163,
+        "target": 5.68,
+        "raw": "6.72"
+      },
+      {
+        "line": 164,
+        "target": 8.01,
+        "raw": "7.64"
+      },
+      {
+        "line": 165,
+        "target": 7.4,
+        "raw": "7.77"
+      },
+      {
+        "line": 166,
+        "target": 7.22,
+        "raw": "7.20"
+      },
+      {
+        "line": 167,
+        "target": 6.48,
+        "raw": "6.41"
+      },
+      {
+        "line": 168,
+        "target": 10.11,
+        "raw": "10.56"
+      },
+      {
+        "line": 169,
+        "target": 7.03,
+        "raw": "6.73"
+      },
+      {
+        "line": 170,
+        "target": 6.82,
+        "raw": "6.38"
+      },
+      {
+        "line": 171,
+        "target": 7.35,
+        "raw": "6.95"
+      },
+      {
+        "line": 172,
+        "target": 5.91,
+        "raw": "5.30"
+      },
+      {
+        "line": 173,
+        "target": 5.3,
+        "raw": "7.52"
+      },
+      {
+        "line": 174,
+        "target": 6.77,
+        "raw": "6.47"
+      },
+      {
+        "line": 175,
+        "target": 5.14,
+        "raw": "5.07"
+      },
+      {
+        "line": 176,
+        "target": 5.42,
+        "raw": "4.24"
+      },
+      {
+        "line": 177,
+        "target": 8.82,
+        "raw": "6.41"
+      },
+      {
+        "line": 178,
+        "target": 6.71,
+        "raw": "7.45"
+      },
+      {
+        "line": 179,
+        "target": 7.71,
+        "raw": "8.59"
+      },
+      {
+        "line": 180,
+        "target": 10.31,
+        "raw": "7.26"
+      },
+      {
+        "line": 181,
+        "target": 5.6,
+        "raw": "6.75"
+      },
+      {
+        "line": 182,
+        "target": 6.66,
+        "raw": "6.64"
+      },
+      {
+        "line": 183,
+        "target": 6.38,
+        "raw": "5.63"
+      },
+      {
+        "line": 184,
+        "target": 6.78,
+        "raw": "6.99"
+      },
+      {
+        "line": 185,
+        "target": 6.82,
+        "raw": "7.42"
+      },
+      {
+        "line": 186,
+        "target": 5.49,
+        "raw": "5.31"
+      },
+      {
+        "line": 187,
+        "target": 6.57,
+        "raw": "6.68"
+      },
+      {
+        "line": 188,
+        "target": 6.32,
+        "raw": "6.13"
+      },
+      {
+        "line": 189,
+        "target": 6.51,
+        "raw": "4.70"
+      },
+      {
+        "line": 190,
+        "target": 6.75,
+        "raw": "7.17"
+      },
+      {
+        "line": 191,
+        "target": 8.99,
+        "raw": "8.40"
+      },
+      {
+        "line": 192,
+        "target": 4.23,
+        "raw": "3.64"
+      },
+      {
+        "line": 193,
+        "target": 5.99,
+        "raw": "6.18"
+      },
+      {
+        "line": 194,
+        "target": 6.79,
+        "raw": "7.35"
+      },
+      {
+        "line": 195,
+        "target": 7.7,
+        "raw": "6.84"
+      },
+      {
+        "line": 196,
+        "target": 8.75,
+        "raw": "7.70"
+      },
+      {
+        "line": 197,
+        "target": 5.25,
+        "raw": "4.70"
+      },
+      {
+        "line": 198,
+        "target": 6.71,
+        "raw": "7.08"
+      },
+      {
+        "line": 199,
+        "target": 5.37,
+        "raw": "6.58"
+      },
+      {
+        "line": 200,
+        "target": 7.14,
+        "raw": "7.61"
+      },
+      {
+        "line": 201,
+        "target": 5.77,
+        "raw": "5.70"
+      },
+      {
+        "line": 202,
+        "target": 7.65,
+        "raw": "7.39"
+      },
+      {
+        "line": 203,
+        "target": 5.15,
+        "raw": "6.32"
+      },
+      {
+        "line": 204,
+        "target": 6.44,
+        "raw": "6.64"
+      },
+      {
+        "line": 205,
+        "target": 5.48,
+        "raw": "5.98"
+      },
+      {
+        "line": 206,
+        "target": 7.63,
+        "raw": "6.60"
+      },
+      {
+        "line": 207,
+        "target": 7.64,
+        "raw": "7.17"
+      },
+      {
+        "line": 208,
+        "target": 6.09,
+        "raw": "6.11"
+      },
+      {
+        "line": 209,
+        "target": 8.32,
+        "raw": "8.90"
+      },
+      {
+        "line": 210,
+        "target": 6.75,
+        "raw": "6.98"
+      },
+      {
+        "line": 211,
+        "target": 7.65,
+        "raw": "7.62"
+      },
+      {
+        "line": 212,
+        "target": 4.05,
+        "raw": "4.37"
+      },
+      {
+        "line": 213,
+        "target": 8.59,
+        "raw": "8.05"
+      },
+      {
+        "line": 214,
+        "target": 5.39,
+        "raw": "4.78"
+      }
+    ]
+  },
+  "agent": {
+    "zero": [
+      {
+        "id": "42478379-audit",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"f42ea2\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"a5f409\"}}\n</tool_call>",
+          "{\"answer\": {\"kd_nm\": 4.5, \"use_as_sd\": null, \"action\": \"hold\"}, \"evidence\": [{\"cite\": \"PMID:42478379\", \"keys\": {\"scope\": \"35c7fd\", \"measurement\": \"f42ea2\", \"comparison\": \"a5f409\", \"construct\": \"c8f52b\"}, \"accession\": \"O95905\"}, {\"cite\": \"f42ea2\", \"source\": \"Fig. 1F / S1 FP\", \"assay\": \"Fluorescence polarization\", \"endpoint\": \"Kd\", \"value\": 4.5, \"unit\": \"µM\", \"error_kind\": \"unspecified\", \"condition\": null}, {\"cite\": \"a5f409\", \"note_a\": \"Initial extraction left probe"
+        ]
+      },
+      {
+        "id": "42478379-normalize",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"f42ea2\"}}\n</tool_call>",
+          "{\n  \"answer\": {\n    \"kd_nm\": 4500,\n    \"apparent\": false\n  },\n  \"evidence\": [\n    {\"cite\": \"PMID:42478379\", \"keys\": {\"scope\": \"35c7fd\", \"measurement\": \"f42ea2\", \"comparison\": \"a5f409\", \"construct\": \"c8f52b\"}, \"accession\": \"O95905\"},\n    {\"cite\": \"f42ea2\", \"source\": \"Fig. 1F / S1 FP\", \"assay\": \"Fluorescence polarization\", \"endpoint\": \"Kd\", \"value\": 4.5, \"unit\": \"µM\", \"error_kind\": \"unspecified\", \"condition\": null}\n  ]\n}"
+        ]
+      },
+      {
+        "id": "42478379-reconcile",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"a5f409\"}}\n</tool_call>",
+          "{\"answer\": {\"action\": \"split\", \"reason\": \"The comparison notes indicate separate observations regarding probe A sequence and its modification used in EMSA, suggesting distinct experimental contexts.\"}, \"evidence\": [{\"cite\": \"PMID:42478379\", \"keys\": {\"scope\": \"35c7fd\", \"measurement\": \"f42ea2\", \"comparison\": \"a5f409\", \"construct\": \"c8f52b\"}, \"accession\": \"O95905\"}, {\"cite\": \"a5f409\", \"note_a\": \"Initial extraction left probe A sequence missing.\", \"note_b\": \"Table S1 FP lists the complete probe A, distinct from the modification used in EMSA.\"}]}"
+        ]
+      },
+      {
+        "id": "42478379-reference",
+        "scores": {
+          "tool_sequence": false,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"35c7fd\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"c8f52b\"}}\n</tool_call>",
+          "{\"answer\": {\"accession\": \"O95905\", \"species\": \"Homo sapiens\", \"parent_length\": 349, \"construct_verified\": false}, \"evidence\": [{\"cite\": \"PMID:42478379\"}, {\"cite\": \"35c7fd\"}, {\"cite\": \"c8f52b\"}]}"
+        ]
+      },
+      {
+        "id": "42478379-screen",
+        "scores": {
+          "tool_sequence": false,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"35c7fd\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"f42ea2\"}}\n</tool_call>",
+          "{\"answer\": {\"decision\": \"include\", \"reasoning\": \"The evidence includes a direct single-strand RNA–protein equilibrium measurement with a reported Kd value of 4.5 µM, indicating a clear and quantifiable interaction.\"}, \"evidence\": [{\"cite\": \"PMID:42478379\"}, {\"cite\": \"35c7fd\"}, {\"cite\": \"f42ea2\"}]}"
+        ]
+      },
+      {
+        "id": "42478379-uncertainty",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"f42ea2\"}}\n</tool_call>",
+          "{\"answer\": {\"error_kind\": \"unspecified\", \"use_as_sd\": false}, \"evidence\": [{\"cite\": \"PMID:42478379\", \"keys\": {\"scope\": \"35c7fd\", \"measurement\": \"f42ea2\", \"comparison\": \"a5f409\", \"construct\": \"c8f52b\"}, \"accession\": \"O95905\"}, {\"cite\": \"f42ea2\", \"source\": \"Fig. 1F / S1 FP\", \"assay\": \"Fluorescence polarization\", \"endpoint\": \"Kd\", \"value\": 4.5, \"unit\": \"µM\", \"error_kind\": \"unspecified\", \"condition\": null}]}"
+        ]
+      },
+      {
+        "id": "42741842-audit",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"da50ac\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"28911a\"}}\n</tool_call>",
+          "{\"answer\": {\"kd_nm\": 19.2, \"use_as_sd\": null, \"action\": \"split\"}, \"evidence\": [{\"cite\": \"PMID:42741842\", \"keys\": {\"scope\": \"ea6515\", \"measurement\": \"da50ac\", \"comparison\": \"28911a\", \"construct\": \"6fa20c\"}, \"accession\": \"Q12400\"}, {\"cite\": \"da50ac\", \"source\": \"Fig. S6A/B\", \"assay\": \"Fluorescence anisotropy\", \"endpoint\": \"Kd,app\", \"value\": 19.2, \"unit\": \"nM\", \"error_kind\": \"propagated\", \"condition\": null}, {\"cite\": \"28911a\", \"note_a\": \"Text names"
+        ]
+      },
+      {
+        "id": "42741842-normalize",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"da50ac\"}}\n</tool_call>",
+          "{\"answer\": {\"kd_nm\": 19.2, \"apparent\": true}, \"evidence\": [{\"cite\": \"PMID:42741842\"}, {\"cite\": \"da50ac\"}]}"
+        ]
+      },
+      {
+        "id": "42741842-reconcile",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"28911a\"}}\n</tool_call>",
+          "{\"answer\":{\"action\":\"split\"},\"evidence\":[{\"cite\":\"PMID:42741842\"},{\"cite\":\"28911a\"}]}"
+        ]
+      },
+      {
+        "id": "42741842-reference",
+        "scores": {
+          "tool_sequence": false,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"ea6515\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"da50ac\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"28911a\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"6fa20c\"}}\n</tool_call>"
+        ]
+      },
+      {
+        "id": "42741842-screen",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"ea6515\"}}\n</tool_call>",
+          "{\"answer\": {\"decision\": \"include\", \"reason\": \"The scope card indicates a direct single-strand RNA–protein equilibrium measurement using fluorescence anisotropy titration with a reported Kd,app value, meeting the criteria for inclusion.\"}, \"evidence\": [{\"cite\": \"PMID:42741842\"}, {\"cite\": \"ea6515\"}]}"
+        ]
+      },
+      {
+        "id": "42741842-uncertainty",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"da50ac\"}}\n</tool_call>",
+          "{\"answer\": {\"error_kind\": \"propagated\", \"use_as_sd\": false}, \"evidence\": [{\"cite\": \"PMID:42741842\", \"keys\": {\"scope\": \"ea6515\", \"measurement\": \"da50ac\", \"comparison\": \"28911a\", \"construct\": \"6fa20c\"}, \"accession\": \"Q12400\"}, {\"cite\": \"da50ac\", \"source\": \"Fig. S6A/B\", \"assay\": \"Fluorescence anisotropy\", \"endpoint\": \"Kd,app\", \"value\": 19.2, \"unit\": \"nM\", \"error_kind\": \"propagated\", \"condition\": null}]}"
+        ]
+      },
+      {
+        "id": "43048858-screen",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"43048858\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"ffb320\"}}\n</tool_call>",
+          "{\"answer\": {\"decision\": \"exclude\", \"reason\": \"The evidence is a review article that summarizes existing literature without containing original direct RNA-protein equilibrium measurement data.\"}, \"evidence\": [{\"cite\": \"PMID:43048858\"}, {\"cite\": \"ffb320\"}]}"
+        ]
+      },
+      {
+        "id": "43179131-screen",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": false,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\": \"catalog\", \"arguments\": {\"pmid\": \"43179131\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\": \"read_card\", \"arguments\": {\"key\": \"e4f357\"}}\n</tool_call>",
+          "{\n  \"answer\": {\n    \"decision\": \"exclude\",\n    \"reason\": \"The evidence does not report specific equilibrium dissociation constants or clear binding titration endpoints, which are necessary for a direct single-strand RNA–protein equilibrium measurement.\"\n  },\n  \"evidence\": [\n    {\"cite\": \"PMID:43179131\", \"key\": \"e4f357\"},\n    {\"cite\": \"e4f357\", \"summary\": \"文中描述了电泳迁移率实验显示结合减弱，并提及解离常数增加，但未在正文中报告具体的平衡解离常数数值或明确的结合滴定终点数据。\", \"paragraph_ids\": [66, 100], \"source\": \"prior Qwen screening note\"}\n  ]\n}"
+        ]
+      }
+    ],
+    "lora": [
+      {
+        "id": "42478379-audit",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": true,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"f42ea2\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"a5f409\"}}\n</tool_call>",
+          "{\"answer\":{\"kd_nm\":4.5,\"use_as_sd\":false,\"action\":\"hold\"},\"evidence\":[\"PMID:42478379\",\"f42ea2\",\"a5f409\"]}"
+        ]
+      },
+      {
+        "id": "42478379-normalize",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"f42ea2\"}}\n</tool_call>",
+          "{\"answer\":{\"kd_nm\":4500,\"apparent\":false},\"evidence\":[\"PMID:42478379\",\"f42ea2\"]}"
+        ]
+      },
+      {
+        "id": "42478379-reconcile",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": true,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"a5f409\"}}\n</tool_call>",
+          "{\"answer\":{\"action\":\"hold\"},\"evidence\":[\"PMID:42478379\",\"a5f409\"]}"
+        ]
+      },
+      {
+        "id": "42478379-reference",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"c8f52b\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"uniprot\",\"arguments\":{\"accession\":\"O95905\"}}\n</tool_call>",
+          "{\"answer\":{\"accession\":\"O95905\",\"species\":\"Homo sapiens\",\"parent_length\":644,\"construct_verified\":false},\"evidence\":[\"PMID:42478379\",\"c8f52b\",\"UniProt:O95905\"]}"
+        ]
+      },
+      {
+        "id": "42478379-screen",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"35c7fd\"}}\n</tool_call>",
+          "{\"answer\":{\"decision\":\"include\"},\"evidence\":[\"PMID:42478379\",\"35c7fd\"]}"
+        ]
+      },
+      {
+        "id": "42478379-uncertainty",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42478379\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"f42ea2\"}}\n</tool_call>",
+          "{\"answer\":{\"error_kind\":\"unspecified\",\"use_as_sd\":false},\"evidence\":[\"PMID:42478379\",\"f42ea2\"]}"
+        ]
+      },
+      {
+        "id": "42741842-audit",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": true,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"da50ac\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"28911a\"}}\n</tool_call>",
+          "{\"answer\":{\"kd_nm\":19.2,\"use_as_sd\":false,\"action\":\"split\"},\"evidence\":[\"PMID:42741842\",\"da50ac\",\"28911a\"]}"
+        ]
+      },
+      {
+        "id": "42741842-normalize",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"da50ac\"}}\n</tool_call>",
+          "{\"answer\":{\"kd_nm\":19.2,\"apparent\":true},\"evidence\":[\"PMID:42741842\",\"da50ac\"]}"
+        ]
+      },
+      {
+        "id": "42741842-reconcile",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"28911a\"}}\n</tool_call>",
+          "{\"answer\":{\"action\":\"hold\"},\"evidence\":[\"PMID:42741842\",\"28911a\"]}"
+        ]
+      },
+      {
+        "id": "42741842-reference",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"6fa20c\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"uniprot\",\"arguments\":{\"accession\":\"Q12400\"}}\n</tool_call>",
+          "{\"answer\":{\"accession\":\"Q12400\",\"species\":\"Saccharomyces cerevisiae (strain ATCC 204508 / S288c)\",\"parent_length\":293,\"construct_verified\":false},\"evidence\":[\"PMID:42741842\",\"6fa20c\",\"UniProt:Q12400\"]}"
+        ]
+      },
+      {
+        "id": "42741842-screen",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"ea6515\"}}\n</tool_call>",
+          "{\"answer\":{\"decision\":\"include\"},\"evidence\":[\"PMID:42741842\",\"ea6515\"]}"
+        ]
+      },
+      {
+        "id": "42741842-uncertainty",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"42741842\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"da50ac\"}}\n</tool_call>",
+          "{\"answer\":{\"error_kind\":\"propagated\",\"use_as_sd\":false},\"evidence\":[\"PMID:42741842\",\"da50ac\"]}"
+        ]
+      },
+      {
+        "id": "43048858-screen",
+        "scores": {
+          "tool_sequence": true,
+          "answer": true,
+          "evidence": true,
+          "completed": true
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"43048858\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"ffb320\"}}\n</tool_call>",
+          "{\"answer\":{\"decision\":\"exclude\"},\"evidence\":[\"PMID:43048858\",\"ffb320\"]}"
+        ]
+      },
+      {
+        "id": "43179131-screen",
+        "scores": {
+          "tool_sequence": true,
+          "answer": false,
+          "evidence": true,
+          "completed": false
+        },
+        "outputs": [
+          "<tool_call>\n{\"name\":\"catalog\",\"arguments\":{\"pmid\":\"43179131\"}}\n</tool_call>",
+          "<tool_call>\n{\"name\":\"read_card\",\"arguments\":{\"key\":\"e4f357\"}}\n</tool_call>",
+          "{\"answer\":{\"decision\":\"exclude\"},\"evidence\":[\"PMID:43179131\",\"e4f357\"]}"
+        ]
+      }
+    ]
+  },
+  "validation": [
+    {
+      "epoch": "epoch-1",
+      "valid": 214,
+      "n": 214,
+      "valid_rate": 1.0,
+      "valid_only": {
+        "mae": 1.1325233644859813,
+        "rmse": 1.453549313740898
+      },
+      "fallback": {
+        "mae": 1.1325233644859813,
+        "rmse": 1.453549313740898
+      },
+      "baseline": {
+        "mae": 1.0530765655162608,
+        "rmse": 1.3393843340118659
+      },
+      "unique_predictions": 163,
+      "pearson_valid": 0.31493782408646165
+    },
+    {
+      "epoch": "epoch-2",
+      "valid": 214,
+      "n": 214,
+      "valid_rate": 1.0,
+      "valid_only": {
+        "mae": 0.7982710280373831,
+        "rmse": 1.019168847731776
+      },
+      "fallback": {
+        "mae": 0.7982710280373831,
+        "rmse": 1.019168847731776
+      },
+      "baseline": {
+        "mae": 1.0530765655162608,
+        "rmse": 1.3393843340118659
+      },
+      "unique_predictions": 163,
+      "pearson_valid": 0.6736736356841477
+    },
+    {
+      "epoch": "epoch-3",
+      "valid": 214,
+      "n": 214,
+      "valid_rate": 1.0,
+      "valid_only": {
+        "mae": 0.6808878504672897,
+        "rmse": 0.9495628605670213
+      },
+      "fallback": {
+        "mae": 0.6808878504672897,
+        "rmse": 0.9495628605670213
+      },
+      "baseline": {
+        "mae": 1.0530765655162608,
+        "rmse": 1.3393843340118659
+      },
+      "unique_predictions": 161,
+      "pearson_valid": 0.7260604970612023
+    }
+  ]
+}
